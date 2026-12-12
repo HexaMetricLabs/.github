@@ -6,7 +6,7 @@
 
 Calculate a part’s mass and volume with a C++ library, desktop application, or command-line interface.
 
-[Website](https://hexametrix.supersonicbee.com/) · [Contact](mailto:contact@supersonicbee.com)
+[Website](https://hexametric.supersonicbee.com/) · [Contact](mailto:contact@supersonicbee.com)
 
 </div>
 
