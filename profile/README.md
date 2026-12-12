@@ -1,21 +1,37 @@
-# MassCalculator
+# HexaMetric
 
-## Introduction
+**Geometry, materials, and engineering computations.**
 
-The [MassCalculator](https://github.com/MassCalculator) organization is a GitHub organization focused on developing a software and hardware solution for mechatronic applications. The organization provides a variety of open-source repositories related to mechatronics and measurement systems.
+HexaMetric is an open-source engineering software project focused on calculating the physical properties of objects based on their geometry, dimensions, and material properties.
+
+Our goal is to provide reusable computation tools for engineering, manufacturing, inventory management, and industrial applications.
 
 ## Projects
 
-To be added.
+### HexaMetric Core
 
-## Collaboration
+A reusable C++ library for engineering computations, designed for integration into desktop applications, embedded systems, and industrial software.
 
-The organization encourages collaboration and welcomes contributions from developers and researchers in the field of mechatronics. The projects are open source and available for anyone to use and contribute to.
+The project focuses on:
 
-## Conclusion
+- Geometric calculations
+- Material properties
+- Mass and volume calculations
+- Density calculations
+- Unit conversions
 
-Overall, the organization at [MassCalculator](https://github.com/MassCalculator) is focused on advancing the field of mechatronics by providing open source software and hardware solutions that enable developers to create advanced measurement systems.
+### HexaMetric GUI
 
-## Useful resources
+A graphical desktop application for performing engineering calculations using HexaMetric Core.
 
-You can find all our documentation, including project descriptions and technical guides, on our website. We also have an active community forum where you can connect with like-minded individuals and exchange ideas.
+### HexaMetric CLI
+
+A command-line interface for engineering calculations, automation, and scripting.
+
+## About
+
+An open-source engineering initiative by [SupersonicBee](https://supersonicbee.com/).
+
+## Contact
+
+[Website](https://hexametric.supersonicbee.com/) · [Email](mailto:contact@supersonicbee.com)
