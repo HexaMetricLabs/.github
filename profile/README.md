@@ -1,6 +1,14 @@
+<div align="center">
+
 # HexaMetric
 
-**Geometry, materials, and engineering computations.**
+### Engineering calculations for geometry and materials.
+
+Calculate a part’s mass and volume with a C++ library, desktop application, or command-line interface.
+
+[Website](https://hexametrix.supersonicbee.com/) · [Contact](mailto:contact@supersonicbee.com)
+
+</div>
 
 HexaMetric is an open-source engineering software project focused on calculating the physical properties of objects based on their geometry, dimensions, and material properties.
 
@@ -8,30 +16,8 @@ Our goal is to provide reusable computation tools for engineering, manufacturing
 
 ## Projects
 
-### HexaMetric Core
-
-A reusable C++ library for engineering computations, designed for integration into desktop applications, embedded systems, and industrial software.
-
-The project focuses on:
-
-- Geometric calculations
-- Material properties
-- Mass and volume calculations
-- Density calculations
-- Unit conversions
-
-### HexaMetric GUI
-
-A graphical desktop application for performing engineering calculations using HexaMetric Core.
-
-### HexaMetric CLI
-
-A command-line interface for engineering calculations, automation, and scripting.
+Use the [desktop app](https://github.com/HexaMetricLabs/masscalculator-gui) to work through a calculation or the [command-line tool](https://github.com/HexaMetricLabs/masscalculator-cli) to automate it. Both use the same [C++ library](https://github.com/HexaMetricLabs/masscalculator-core), which you can also use in your own software.
 
 ## About
 
-An open-source engineering initiative by [SupersonicBee](https://supersonicbee.com/).
-
-## Contact
-
-[Website](https://hexametric.supersonicbee.com/) · [Email](mailto:contact@supersonicbee.com)
+An open-source engineering initiative by [Supersonic Bee](https://github.com/SupersonicBee).
