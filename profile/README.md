@@ -16,7 +16,7 @@ Our goal is to provide reusable computation tools for engineering, manufacturing
 
 ## Projects
 
-Use the [desktop app](https://github.com/HexaMetricLabs/masscalculator-gui) to work through a calculation or the [command-line tool](https://github.com/HexaMetricLabs/masscalculator-cli) to automate it. Both use the same [C++ library](https://github.com/HexaMetricLabs/masscalculator-core), which you can also use in your own software.
+Use the [desktop app](https://github.com/hexametriclabs/hexametric-gui) to work through a calculation or the [command-line tool](https://github.com/hexametriclabs/hexametric-cli) to automate it. Both use the same [C++ library](https://github.com/hexametriclabs/hexametric-core), which you can also use in your own software.
 
 ## About
 
